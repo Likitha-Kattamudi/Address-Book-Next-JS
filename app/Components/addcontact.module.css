@@ -1,0 +1,71 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+ 
+}
+
+.modal {
+  background: #fff;
+  width: 600px;
+  padding: 20px;
+  border-radius: 4px;
+  margin-left: 40%;
+   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.modal label {
+  display: block;
+  margin-top: 12px;
+  font-weight: 500;
+  color:black;
+}
+
+.modal input,
+.modal textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid #ccc;
+}
+
+.row {
+  display: flex;
+  gap: 16px;
+}
+
+.row > div {
+  flex: 1;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.addBtn {
+  background: #5aa000;
+  color: white;
+  border: none;
+  padding: 8px 24px;
+  cursor: pointer;
+}
+
+.cancelBtn {
+  background: transparent;
+  border: 1px solid #ccc;
+  padding: 8px 16px;
+  cursor: pointer;
+  color: black;
+}
+.error {
+  color: #d32f2f;
+  font-size: 13px;
+  margin-top: 6px;
+}
+

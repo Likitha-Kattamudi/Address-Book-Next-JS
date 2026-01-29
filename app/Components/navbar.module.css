@@ -1,0 +1,21 @@
+.navbar{
+   color: #fff;
+    background-color: black;
+    /* height: 5vh; */
+
+    font-family: inherit;
+    font-size: 1rem;
+    display: flex;
+    flex-direction: row;
+    gap: 0.8rem;
+    padding-left: 1rem;
+    font-weight: bold;
+}
+.addButton{
+    padding: 8px;
+}
+.addButton:hover{
+    cursor: pointer;
+background-color: chocolate;
+}
+
